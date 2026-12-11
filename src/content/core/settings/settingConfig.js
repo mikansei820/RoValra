@@ -100,7 +100,7 @@ export const SETTINGS_CONFIG = {
                         label: languageLabel('Vietnamese (Tiếng Việt)', 'vi'),
                         value: 'vi',
                     },
-                                        {
+                    {
                         label: languageLabel('Korean (한국어)', 'ko'),
                         value: 'ko',
                     },
